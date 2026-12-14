@@ -6,7 +6,7 @@ My personal agent skills for Claude Code and other agents that read `SKILL.md`.
 
 | Skill | What it does |
 | --- | --- |
-| [shape-idea](skills/shape-idea/SKILL.md) | Turns a fuzzy product idea into something buildable in six steps: split domain vs. tech, find references, get interviewed, build a tech glossary, run a pre-mortem, spike the unknowns. Written in Traditional Chinese. |
+| [shape-idea](skills/shape-idea/SKILL.md) | Turns a fuzzy product idea into something buildable: profile the user, split domain vs. tech, find references, get interviewed, build a tech glossary, list known pitfalls and run a pre-mortem, set scope and success criteria, spike the unknowns. Saves progress to `docs/shape-idea.md` so it can resume across sessions. Written in Traditional Chinese. |
 
 ## Install
 
