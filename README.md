@@ -6,7 +6,7 @@ My personal agent skills for Claude Code and other agents that read `SKILL.md`.
 
 | Skill | What it does |
 | --- | --- |
-| [find-ideas](skills/find-ideas/SKILL.md) | Structured ideation for a new product or a new feature: find pain points (JTBD), diverge with several lenses, score, verify against existing products, find the riskiest assumption, then hand the chosen idea to `shape-idea`. Keeps every idea, including rejected ones, in `~/.claude/ideas.md`. Written in Traditional Chinese. |
+| [find-ideas](skills/find-ideas/SKILL.md) | Structured ideation for a new product or a new feature: find pain points (JTBD), diverge with several lenses, score, verify against existing products, find the riskiest assumption, then hand the chosen idea to `shape-idea`. Keeps every idea, including rejected ones, in one list stored where the user chooses: local, a cloud-synced folder, a Google Doc or Notion page via connector, or pasted in chat. Written in Traditional Chinese. |
 | [shape-idea](skills/shape-idea/SKILL.md) | Turns a fuzzy product idea into something buildable: profile the user, split domain vs. tech, find references, get interviewed, build a tech glossary, list known pitfalls and run a pre-mortem, set scope and success criteria, spike the unknowns. Saves progress to `docs/shape-idea.md` so it can resume across sessions. Written in Traditional Chinese. |
 
 ## Install
