@@ -2,8 +2,7 @@
   "name": "product-loop",
   "displayName": "Product Loop",
   "description": "Product loop skills guided by Quill, a sharp-tongued product wizard: brew ideas from collected ingredients, find and shape ideas into buildable scope, review outcomes after launch, and turn projects into portfolio stories. Written in Traditional Chinese.",
-  "version": "1.2.0",
-  "icon": "./.claude-plugin/icon.png",
+  "version": "1.2.1",
   "author": {
     "name": "minuet878-prog"
   },
