@@ -1,110 +1,133 @@
+<div align="center">
+
 # product-loop-skills
 
-給 Claude Code 等 AI agent 用的產品開發 skills：從找點子、把點子想清楚，到上線後回顧，最後整理成作品集。Skill 內文為繁體中文。
+**從找點子、想清楚、上線回顧，到整理成作品集的 AI 產品開發迴圈**
 
-Agent skills for Claude Code and other agents that read `SKILL.md`: find ideas, shape them into something buildable, review outcomes after launch, and turn projects into portfolio material. The skills are written in Traditional Chinese.
+[![License: MIT](https://img.shields.io/badge/license-MIT-0F6E56.svg)](LICENSE)
+[![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-D97757.svg)](#快速安裝)
+[![Skills](https://img.shields.io/badge/skills-4-1D9E75.svg)](#四個-skill)
+[![Language](https://img.shields.io/badge/%E8%AA%9E%E8%A8%80-%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-BA7517.svg)](#)
 
-## 緣起 / Why
+**繁體中文** · [English](README.en.md)
 
-我用 [Matt Pocock 的 skills](https://github.com/mattpocock/skills)（grill-with-docs → to-spec → to-tickets → implement → code-review → pr → retro）做自己的產品。這套流程把「從想清楚到合併程式碼」這段處理得很好，但在它的範圍之外，我一直遇到下面這些痛點。這個 repo 補的就是這些缺口。
+</div>
 
-I build my own products with [Matt Pocock's skills](https://github.com/mattpocock/skills). That flow covers "from a clear plan to merged code" very well, but outside its scope I kept hitting the pain points below. This repo fills those gaps.
+<br>
 
-| 痛點 / Pain point | 由誰處理 / Handled by |
-| --- | --- |
-| 想做新東西，卻只能憑感覺丟點子給 AI，沒有結構 / Asking AI for "good ideas" with no structure | `find-ideas` |
-| 同時開太多條線，每條都做不完 / Too many things in progress, nothing gets finished | `find-ideas`（WIP 上限關卡 / WIP limit gate） |
-| 只有模糊的想法，講不出技術名詞，grill 的問題答不出來 / A fuzzy idea, no technical vocabulary, can't answer the grilling questions | `shape-idea` |
-| 不知道這類產品前人踩過什麼坑 / Not knowing the pitfalls others already hit | `shape-idea`（已知的坑 / known pitfalls） |
-| 做完上線卻沒有人用，也沒想過使用者從哪來、怎麼賺錢 / Shipped but no users; never planned reach or revenue | `shape-idea`、`review-outcome` |
-| 流程停在合併程式碼，沒人回頭看產品到底有沒有成功 / The flow ends at merge; nobody checks whether the product worked | `review-outcome` |
-| 找不到真人做可用性測試 / No real people for usability testing | `review-outcome`（不需真人的檢查 / checks without testers） |
-| AI 寫的功能，自己說不清楚怎麼運作 / Can't explain how AI-written features work | `review-outcome`、`project-story` |
-| 給 AI 讀的文件越寫越多，彼此矛盾 / Docs for the AI grow and contradict each other | `review-outcome`（文件一致性檢查 / doc consistency check） |
-| 做了很多專案，面試卻講不出來 / Many projects, but nothing ready for interviews | `project-story` |
+<p align="center">
+  <img src="docs/loop.png" alt="find-ideas、shape-idea、開發、review-outcome 組成的迴圈，project-story 從旁整理作品集" width="900">
+</p>
 
-## 迴圈 / The loop
+## 快速安裝
 
-![product loop diagram](docs/loop.png)
-
-<details>
-<summary>Mermaid 原始碼 / Mermaid source</summary>
-
-```mermaid
-flowchart LR
-    FI["find-ideas<br/>找點子 / ideate"] --> SI["shape-idea<br/>想清楚 / shape"]
-    SI --> GW
-
-    subgraph MP["mattpocock/skills：開發 / build"]
-        direction LR
-        GW["grill-with-docs"] --> TS["to-spec"] --> TT["to-tickets"] --> IM["implement"] --> CR["code-review"] --> PR["pr"] --> RE["retro"]
-    end
-
-    RE --> RO["review-outcome<br/>上線後回顧 / review"]
-    RO -- "新痛點 / new pain points" --> FI
-    RO -. "素材 / material" .-> PS["project-story<br/>作品集 / portfolio"]
-    SI -. "素材 / material" .-> PS
-```
-
-</details>
-
-- **實線**是主要流程：一個點子從發想、規劃、開發到上線回顧，回顧發現的新痛點再回到發想，形成一個圈。
-- **虛線**是素材來源：`project-story` 讀前面各步驟留下的紀錄，隨時都能整理成作品集。
-- 開發階段不一定要用 Matt Pocock 的 skills，換成任何流程都可以。
-
-- **Solid arrows** are the main flow: an idea goes from ideation and shaping through building to a post-launch review, whose new pain points feed the next round.
-- **Dotted arrows** are inputs: `project-story` reads the records the other steps leave behind.
-- The build stage works with any workflow, not only Matt Pocock's skills.
-
-## Skills
-
-| Skill | 用途 | What it does |
-| --- | --- | --- |
-| [find-ideas](skills/find-ideas/SKILL.md) | 從痛點出發發想新產品或新功能：JTBD、發散、評分、查證、找出最危險的假設。有 WIP 上限關卡，避免新點子疊在沒做完的工作上。所有點子存在一份清單，位置由使用者選。 | Structured ideation from pain points (JTBD), diverge, score, verify against existing products, find the riskiest assumption. A WIP limit gate keeps new ideas from piling onto unfinished work. Every idea goes into one list stored where the user chooses. |
-| [shape-idea](skills/shape-idea/SKILL.md) | 把模糊的點子變成可以動手做的範圍：分清楚領域與技術、找參照物、反向訪談、技術詞彙表、已知的坑與事前驗屍、範圍與成功標準（真的要上線時加上第一批使用者與收入模式）、spike。進度存在 `docs/shape-idea.md`，可以中斷後接續。 | Turns a fuzzy idea into buildable scope: domain vs. tech, references, interview, tech glossary, known pitfalls and pre-mortem, scope and success criteria (plus first users and revenue for real products), spikes. Saves progress to `docs/shape-idea.md` so it can resume. |
-| [review-outcome](skills/review-outcome/SKILL.md) | 上線後回顧：對照當初的成功標準、不需要真人的可用性檢查（自動化無障礙檢查、啟發式評估、認知走查）、找根本原因、決定下一步、檢查自己是否理解 AI 寫的功能、檢查文件是否互相矛盾，並把新痛點送回點子清單。 | Post-launch review: compare with the original success criteria, usability checks that need no testers (automated accessibility scan, heuristic evaluation, cognitive walkthrough), root causes, next step, check the user understands AI-written features, check docs for contradictions, feed new pain points back. |
-| [project-story](skills/project-story/SKILL.md) | 把專案誠實地整理成案例說明、履歷條列和 STAR 面試故事，釐清人與 AI 的分工，最後模擬技術面試追問。 | Turns a project into an honest case study, resume bullets and STAR stories, clarifies the human vs. AI division of work, then runs a mock technical interview. |
-
-## 安裝 / Install
-
-**一次裝好四個（Claude Code plugin，推薦）/ All four at once as a Claude Code plugin (recommended)**
-
-在 Claude Code 裡輸入 / In Claude Code, run:
+在 Claude Code 裡輸入一行，四個 skill 一次裝好：
 
 ```
 /plugin install product-loop --marketplace minuet878-prog/product-loop-skills
 ```
 
-需要 Claude Code 2.1.275 以上。舊版本改用兩行 / Needs Claude Code 2.1.275 or later. On older versions:
+裝好之後直接說「幫我想新功能」「這個點子我講不清楚」「這個功能上線一個月了，成效如何」，對應的 skill 就會啟動；也可以用 `/product-loop:find-ideas` 這類指令直接叫出來。
+
+其他安裝方式見[下方](#其他安裝方式)。
+
+## 四個 skill
+
+| Skill | 什麼時候用 | 你會得到 |
+| :-- | :-- | :-- |
+| 💡 **[find-ideas](skills/find-ideas/SKILL.md)** | 想做新產品或新功能，但不知道做什麼 | 從痛點出發的點子清單、評分、查證結果、最危險的假設 |
+| 🧭 **[shape-idea](skills/shape-idea/SKILL.md)** | 有點子，但講不清楚、不知道會踩什麼坑 | 技術詞彙表、已知的坑、範圍與成功標準，可以直接交給開發流程 |
+| 🔍 **[review-outcome](skills/review-outcome/SKILL.md)** | 產品或功能上線一段時間後 | 成果對照、不需真人的可用性檢查、下一步決策、新的痛點 |
+| 📁 **[project-story](skills/project-story/SKILL.md)** | 要寫作品集、履歷，或準備面試 | 案例說明、履歷條列、STAR 面試故事、模擬追問 |
+
+開發階段不在這四個 skill 裡，可以搭配任何流程。我自己用的是 [Matt Pocock 的 skills](https://github.com/mattpocock/skills)。
+
+## 為什麼做這個
+
+我用 Matt Pocock 的 skills（grill-with-docs → to-spec → to-tickets → implement → code-review → pr → retro）開發自己的產品。這套流程把「從計畫到合併程式碼」處理得很好，但在它的範圍之外，我一直遇到下面這些痛點：
+
+| 痛點 | 由誰處理 |
+| :-- | :-- |
+| 想做新東西，卻只能憑感覺請 AI 丟點子 | `find-ideas` |
+| 同時開太多條線，每條都做不完 | `find-ideas` 的 WIP 上限關卡 |
+| 只有模糊的想法，講不出技術名詞，答不出 grill 的問題 | `shape-idea` |
+| 不知道這類產品前人踩過什麼坑 | `shape-idea` |
+| 上線了卻沒人用，也沒想過使用者從哪來、怎麼賺錢 | `shape-idea`、`review-outcome` |
+| 流程停在合併程式碼，沒人回頭看產品有沒有成功 | `review-outcome` |
+| 找不到真人做可用性測試 | `review-outcome` |
+| AI 寫的功能，自己說不清楚怎麼運作 | `review-outcome`、`project-story` |
+| 給 AI 讀的文件越寫越多，彼此矛盾 | `review-outcome` |
+| 做了很多專案，面試卻講不出來 | `project-story` |
+
+## 設計原則
+
+- **一次一題，附推薦答案**：你只需要判斷對不對，不用自己想出名詞。
+- **名詞先解釋**：技術或方法論名詞第一次出現時，先用一句白話說明。
+- **查證，不編造**：提到真實產品、數字或評論時先搜尋；查不到就標「未查證」。
+- **你的專業為準**：你熟悉的領域，以你的判斷為準，AI 不替你推薦。
+- **誠實**：作品集素材每一句都要有出處，不把 AI 做的事寫成你做的。
+- **不綁資料夾**：換電腦也能用，詳見下方。
+
+## 不需要固定資料夾
+
+- **使用者輪廓**：先用 AI 已經知道的資訊（聊天記憶、`CLAUDE.md`），再讀 `~/.claude/user-profile.md`，都沒有才問你兩個問題。
+- **點子清單**：第一次使用時由你選擇放在哪裡，可以是本機、雲端同步資料夾、透過連接器存到 Google Docs 或 Notion，或只在對話中貼上。
+
+## 其他安裝方式
+
+<details>
+<summary>舊版 Claude Code（2.1.275 以前）</summary>
 
 ```
 /plugin marketplace add minuet878-prog/product-loop-skills
 /plugin install product-loop@product-loop-skills
 ```
 
-裝成 plugin 後，skill 名稱會加上前綴，例如 `/product-loop:find-ideas`。之後用 `/plugin marketplace update product-loop-skills` 更新。
-As a plugin, skills get a prefix, e.g. `/product-loop:find-ideas`. Update with `/plugin marketplace update product-loop-skills`.
+之後用 `/plugin marketplace update product-loop-skills` 更新。
 
-**用 skills CLI 一次裝好（也支援 Claude Code 以外的 agent）/ With the skills CLI (works with other agents too)**
+</details>
+
+<details>
+<summary>skills CLI（也支援 Claude Code 以外的 agent）</summary>
 
 ```bash
 npx skills add minuet878-prog/product-loop-skills --skill '*' -g -a claude-code -y
 ```
 
 想裝到其他 agent，把 `-a claude-code` 換掉或拿掉；只想裝其中一個，把 `'*'` 換成 skill 名稱。
-For other agents, change or drop `-a claude-code`; to install one skill, replace `'*'` with its name.
 
-**手動 / Manually**
+</details>
+
+<details>
+<summary>手動複製</summary>
 
 把 `skills/` 底下的資料夾複製到 `~/.claude/skills/`。
-Copy the folders under `skills/` into `~/.claude/skills/`.
 
-## 不需要固定資料夾 / No fixed folder
+</details>
 
-所有 skill 都會先用 AI 已經知道的資訊（聊天記憶、`CLAUDE.md`）來認識使用者，找不到才讀 `~/.claude/user-profile.md`，再找不到才問兩個問題。點子清單的位置在第一次使用時由使用者選擇：本機、雲端同步資料夾、透過連接器存到 Google Docs 或 Notion，或只在對話中貼上。
+<details>
+<summary>迴圈圖的 Mermaid 原始碼</summary>
 
-Every skill first uses what the agent already knows about the user (chat memory, `CLAUDE.md`), then `~/.claude/user-profile.md`, and only then asks two questions. The idea list's location is chosen on first use: local, a cloud-synced folder, a Google Doc or Notion page via connector, or pasted in chat.
+圖片由 [`docs/draw_loop.py`](docs/draw_loop.py) 產生。下面是同一張圖的 Mermaid 版本，方便修改。
 
-## 授權 / License
+```mermaid
+flowchart LR
+    FI["find-ideas<br/>找點子"] --> SI["shape-idea<br/>想清楚"]
+    SI --> GW
+
+    subgraph MP["mattpocock/skills：開發"]
+        direction LR
+        GW["grill-with-docs"] --> TS["to-spec"] --> TT["to-tickets"] --> IM["implement"] --> CR["code-review"] --> PR["pr"] --> RE["retro"]
+    end
+
+    RE --> RO["review-outcome<br/>上線後回顧"]
+    RO -- "新痛點" --> FI
+    RO -. "素材" .-> PS["project-story<br/>作品集"]
+    SI -. "素材" .-> PS
+```
+
+</details>
+
+## 授權
 
 [MIT](LICENSE)
