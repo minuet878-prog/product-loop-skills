@@ -8,7 +8,7 @@ Guided by Quill, a sharp-tongued product wizard 🧙
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-0F6E56.svg)](LICENSE)
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-D97757.svg)](#quick-install)
-[![Skills](https://img.shields.io/badge/skills-4-1D9E75.svg)](#the-four-skills)
+[![Skills](https://img.shields.io/badge/skills-5-1D9E75.svg)](#the-five-skills)
 [![Language](https://img.shields.io/badge/skills%20written%20in-Traditional%20Chinese-BA7517.svg)](#)
 
 [繁體中文](README.md) · **English**
@@ -25,7 +25,7 @@ Guided by Quill, a sharp-tongued product wizard 🧙
 
 ## Quick install
 
-One line in Claude Code installs all four skills:
+One line in Claude Code installs all five skills:
 
 ```
 /plugin install product-loop --marketplace minuet878-prog/product-loop-skills
@@ -37,17 +37,18 @@ See [other install options](#other-install-options) below.
 
 ## Meet Quill
 
-Quill (奎爾) is a witty, slightly sharp-tongued product wizard who walks you through the four skills. He only quips at the start and end of each step; questions, recommended answers and deliverables stay plain and clear.
+Quill (奎爾) is a witty, slightly sharp-tongued product wizard who walks you through every skill. He only quips at the start and end of each step; questions, recommended answers and deliverables stay plain and clear.
 
 - He roasts ideas and plans, never you.
 - Risks and honest assessments always beat a punchline.
 - He tones it down when you seem rushed or frustrated.
 - Don't want the character? Say "no character" or "talk normally". Want him back? Say "bring Quill back".
 
-## The four skills
+## The five skills
 
 | Skill | Spell | Use it when | You get |
 | :-- | :-- | :-- | :-- |
+| 🧪 **[idea-potion](skills/idea-potion/SKILL.md)** | Potion Workshop | You have scattered sparks of inspiration and want to keep them and mix them later | An ingredient shelf, freshly brewed ideas (including one deliberately weird potion), a reusable recipe book |
 | 💡 **[find-ideas](skills/find-ideas/SKILL.md)** | Pain-Seeking | You want to build something new but don't know what | An idea list grounded in pain points, scores, verification against existing products, the riskiest assumption |
 | 🧭 **[shape-idea](skills/shape-idea/SKILL.md)** | Shaping | You have an idea but can't describe it or foresee the pitfalls | A tech glossary, known pitfalls, scope and success criteria, ready for your build workflow |
 | 🔍 **[review-outcome](skills/review-outcome/SKILL.md)** | Mirror of Hindsight | A product or feature has been live for a while | Results vs. original goals, usability checks without testers, a next-step decision, new pain points |
@@ -62,6 +63,7 @@ I build my own products with Matt Pocock's skills (grill-with-docs → to-spec �
 | Pain point | Handled by |
 | :-- | :-- |
 | Asking AI for "good ideas" with no structure | `find-ideas` |
+| Scattered sparks of inspiration with nowhere to keep them | `idea-potion` |
 | Too many things in progress, nothing gets finished | `find-ideas` WIP limit gate |
 | A fuzzy idea, no technical vocabulary, can't answer the grilling questions | `shape-idea` |
 | Not knowing the pitfalls others already hit | `shape-idea` |

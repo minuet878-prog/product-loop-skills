@@ -108,6 +108,7 @@ description: Structured product ideation, for a brand-new product or a new featu
 - **交集**：使用者的專長領域 × 某項技術。例如「聽力學 × 語音辨識」。
 - **自動化**：如果 AI 或程式能自動做掉這個流程的某一步，會是哪一步？
 - **反轉**：如果要讓這個問題更嚴重，會怎麼做？然後反著做。
+- **從材料櫃撈材料**：讀點子清單所在文件的 `## 材料櫃` 段落（`idea-potion` 累積的材料），挑跟這個痛點相關的能力、技術、觀察或調味料，用強制連結的方式組合。材料櫃是空的就跳過。
 - **SCAMPER**：一組改造既有做法的提問。依序問：能不能替換（Substitute）、合併（Combine）、借用別處的做法（Adapt）、放大或縮小（Modify）、挪作他用（Put to another use）、刪掉（Eliminate）、順序反過來（Reverse）？
 - **現有產品加功能時**：也考慮「刪掉一個功能」或「把現有功能做得更簡單」，不一定要新增。
 
