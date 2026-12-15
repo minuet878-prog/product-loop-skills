@@ -18,7 +18,7 @@
 <br>
 
 <p align="center">
-  <img src="docs/loop.png" alt="find-ideas、shape-idea、開發、review-outcome 組成的迴圈，project-story 從旁整理作品集" width="900">
+  <img src="https://raw.githubusercontent.com/minuet878-prog/product-loop-skills/assets/loop.png" alt="find-ideas、shape-idea、開發、review-outcome 組成的迴圈，project-story 從旁整理作品集" width="900">
 </p>
 
 ## 快速安裝

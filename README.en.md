@@ -18,7 +18,7 @@ Guided by Quill, a sharp-tongued product wizard 🧙
 <br>
 
 <p align="center">
-  <img src="docs/loop.png" alt="A loop of find-ideas, shape-idea, build, and review-outcome, with project-story turning the records into a portfolio" width="900">
+  <img src="https://raw.githubusercontent.com/minuet878-prog/product-loop-skills/assets/loop.png" alt="A loop of find-ideas, shape-idea, build, and review-outcome, with project-story turning the records into a portfolio" width="900">
 </p>
 
 > The skills themselves are written in Traditional Chinese. They work with any agent that reads `SKILL.md`, and the agent will follow them in whatever language you chat in.
