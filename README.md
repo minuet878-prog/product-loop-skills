@@ -108,7 +108,7 @@ npx skills add minuet878-prog/product-loop-skills --skill '*' -g -a claude-code 
 <details>
 <summary>迴圈圖的 Mermaid 原始碼</summary>
 
-圖片由 [`docs/draw_loop.py`](docs/draw_loop.py) 產生。下面是同一張圖的 Mermaid 版本，方便修改。
+下面是同一張圖的 Mermaid 版本，方便修改。
 
 ```mermaid
 flowchart LR
