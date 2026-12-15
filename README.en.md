@@ -41,6 +41,18 @@ Quill (奎爾) is a witty, slightly sharp-tongued product wizard who walks you t
 
 For more magic, pair it with [Quill's workshop (quill-workshop)](https://github.com/minuet878-prog/quill-workshop): an 8-bit pixel-art theme for Claude whose scene changes with the spell being cast.
 
+Used together, the whole loop plays out as a dream, with nothing to set up:
+
+| Stage | What you see |
+| :-- | :-- |
+| `idea-potion`, `find-ideas`, `shape-idea` | The workshop opens, with the scene of the spell being cast |
+| You agree to start building | The eyes close, and a summary of the idea is handed over to a new session |
+| Development (not part of these skills) | A black-and-white bit world |
+| Development ends | Day breaks, and the workshop wakes |
+| `review-outcome`, `project-story` | Back in the workshop for the second half of the loop |
+
+Without the theme, the five skills work exactly the same. See [how the two fit together](docs/workshop-integration.md) (Traditional Chinese).
+
 <p align="center"><img src="https://raw.githubusercontent.com/minuet878-prog/quill-workshop/main/assets/spells.png" alt="Pixel-art scenes for the five spells" width="720"></p>
 
 ## The five skills

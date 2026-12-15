@@ -41,6 +41,18 @@
 
 想要更有魔法感，可以搭配 [奎爾的工坊（quill-workshop）](https://github.com/minuet878-prog/quill-workshop)：一套 8-bit 像素風的 Claude 介面主題，場景會跟著正在施展的咒語切換。
 
+兩個一起使用時，整個迴圈會演成一場夢，不需要設定：
+
+| 階段 | 畫面 |
+| :-- | :-- |
+| `idea-potion`、`find-ideas`、`shape-idea` | 工坊開門，場景換成對應的咒語 |
+| 同意進入開發 | 眼皮闔上，點子摘要交接到新的 session |
+| 開發（不在這五個 skill 裡） | 黑白的位元世界 |
+| 開發結束 | 天亮，原本的工坊醒來 |
+| `review-outcome`、`project-story` | 回到工坊，接上迴圈的後半段 |
+
+沒有主題時，五個 skill 的用法和結果完全一樣。兩者怎麼接在一起，見 [整合說明](docs/workshop-integration.md)。
+
 <p align="center"><img src="https://raw.githubusercontent.com/minuet878-prog/quill-workshop/main/assets/spells.png" alt="五個咒語對應的像素風場景" width="720"></p>
 
 ## 五個 skill
