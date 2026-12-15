@@ -25,6 +25,11 @@ I build my own products with [Matt Pocock's skills](https://github.com/mattpococ
 
 ## 迴圈 / The loop
 
+![product loop diagram](docs/loop.png)
+
+<details>
+<summary>Mermaid 原始碼 / Mermaid source</summary>
+
 ```mermaid
 flowchart LR
     FI["find-ideas<br/>找點子 / ideate"] --> SI["shape-idea<br/>想清楚 / shape"]
@@ -40,6 +45,8 @@ flowchart LR
     RO -. "素材 / material" .-> PS["project-story<br/>作品集 / portfolio"]
     SI -. "素材 / material" .-> PS
 ```
+
+</details>
 
 - **實線**是主要流程：一個點子從發想、規劃、開發到上線回顧，回顧發現的新痛點再回到發想，形成一個圈。
 - **虛線**是素材來源：`project-story` 讀前面各步驟留下的紀錄，隨時都能整理成作品集。
@@ -60,15 +67,37 @@ flowchart LR
 
 ## 安裝 / Install
 
-```bash
-npx skills add minuet878-prog/product-loop-skills --skill find-ideas
-npx skills add minuet878-prog/product-loop-skills --skill shape-idea
-npx skills add minuet878-prog/product-loop-skills --skill review-outcome
-npx skills add minuet878-prog/product-loop-skills --skill project-story
+**一次裝好四個（Claude Code plugin，推薦）/ All four at once as a Claude Code plugin (recommended)**
+
+在 Claude Code 裡輸入 / In Claude Code, run:
+
+```
+/plugin install product-loop --marketplace minuet878-prog/product-loop-skills
 ```
 
-也可以直接把 `skills/` 底下的資料夾複製到 `~/.claude/skills/`。
-Or copy the folders under `skills/` into `~/.claude/skills/`.
+需要 Claude Code 2.1.275 以上。舊版本改用兩行 / Needs Claude Code 2.1.275 or later. On older versions:
+
+```
+/plugin marketplace add minuet878-prog/product-loop-skills
+/plugin install product-loop@product-loop-skills
+```
+
+裝成 plugin 後，skill 名稱會加上前綴，例如 `/product-loop:find-ideas`。之後用 `/plugin marketplace update product-loop-skills` 更新。
+As a plugin, skills get a prefix, e.g. `/product-loop:find-ideas`. Update with `/plugin marketplace update product-loop-skills`.
+
+**用 skills CLI 一次裝好（也支援 Claude Code 以外的 agent）/ With the skills CLI (works with other agents too)**
+
+```bash
+npx skills add minuet878-prog/product-loop-skills --skill '*' -g -a claude-code -y
+```
+
+想裝到其他 agent，把 `-a claude-code` 換掉或拿掉；只想裝其中一個，把 `'*'` 換成 skill 名稱。
+For other agents, change or drop `-a claude-code`; to install one skill, replace `'*'` with its name.
+
+**手動 / Manually**
+
+把 `skills/` 底下的資料夾複製到 `~/.claude/skills/`。
+Copy the folders under `skills/` into `~/.claude/skills/`.
 
 ## 不需要固定資料夾 / No fixed folder
 

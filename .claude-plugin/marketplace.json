@@ -1,0 +1,14 @@
+{
+  "name": "product-loop-skills",
+  "description": "Product loop skills for Claude Code, written in Traditional Chinese.",
+  "owner": {
+    "name": "minuet878-prog"
+  },
+  "plugins": [
+    {
+      "name": "product-loop",
+      "source": "./",
+      "description": "find-ideas, shape-idea, review-outcome and project-story in one plugin."
+    }
+  ]
+}

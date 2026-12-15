@@ -1,0 +1,12 @@
+{
+  "name": "product-loop",
+  "description": "Product loop skills: find ideas, shape them into buildable scope, review outcomes after launch, and turn projects into portfolio stories. Written in Traditional Chinese.",
+  "version": "1.0.0",
+  "author": {
+    "name": "minuet878-prog"
+  },
+  "homepage": "https://github.com/minuet878-prog/product-loop-skills",
+  "repository": "https://github.com/minuet878-prog/product-loop-skills",
+  "license": "MIT",
+  "keywords": ["product", "ideation", "planning", "review", "portfolio", "zh-TW"]
+}
