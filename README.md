@@ -4,18 +4,50 @@
 
 Agent skills for Claude Code and other agents that read `SKILL.md`: find ideas, shape them into something buildable, review outcomes after launch, and turn projects into portfolio material. The skills are written in Traditional Chinese.
 
+## 緣起 / Why
+
+我用 [Matt Pocock 的 skills](https://github.com/mattpocock/skills)（grill-with-docs → to-spec → to-tickets → implement → code-review → pr → retro）做自己的產品。這套流程把「從想清楚到合併程式碼」這段處理得很好，但在它的範圍之外，我一直遇到下面這些痛點。這個 repo 補的就是這些缺口。
+
+I build my own products with [Matt Pocock's skills](https://github.com/mattpocock/skills). That flow covers "from a clear plan to merged code" very well, but outside its scope I kept hitting the pain points below. This repo fills those gaps.
+
+| 痛點 / Pain point | 由誰處理 / Handled by |
+| --- | --- |
+| 想做新東西，卻只能憑感覺丟點子給 AI，沒有結構 / Asking AI for "good ideas" with no structure | `find-ideas` |
+| 同時開太多條線，每條都做不完 / Too many things in progress, nothing gets finished | `find-ideas`（WIP 上限關卡 / WIP limit gate） |
+| 只有模糊的想法，講不出技術名詞，grill 的問題答不出來 / A fuzzy idea, no technical vocabulary, can't answer the grilling questions | `shape-idea` |
+| 不知道這類產品前人踩過什麼坑 / Not knowing the pitfalls others already hit | `shape-idea`（已知的坑 / known pitfalls） |
+| 做完上線卻沒有人用，也沒想過使用者從哪來、怎麼賺錢 / Shipped but no users; never planned reach or revenue | `shape-idea`、`review-outcome` |
+| 流程停在合併程式碼，沒人回頭看產品到底有沒有成功 / The flow ends at merge; nobody checks whether the product worked | `review-outcome` |
+| 找不到真人做可用性測試 / No real people for usability testing | `review-outcome`（不需真人的檢查 / checks without testers） |
+| AI 寫的功能，自己說不清楚怎麼運作 / Can't explain how AI-written features work | `review-outcome`、`project-story` |
+| 給 AI 讀的文件越寫越多，彼此矛盾 / Docs for the AI grow and contradict each other | `review-outcome`（文件一致性檢查 / doc consistency check） |
+| 做了很多專案，面試卻講不出來 / Many projects, but nothing ready for interviews | `project-story` |
+
 ## 迴圈 / The loop
 
-```
-find-ideas → shape-idea → （開發 / build）→ review-outcome
-    ↑                                           │
-    └──────────── 新的痛點 / new pain points ───┘
+```mermaid
+flowchart LR
+    FI["find-ideas<br/>找點子 / ideate"] --> SI["shape-idea<br/>想清楚 / shape"]
+    SI --> GW
 
-project-story：任何階段都能把專案整理成作品集 / turn any project into portfolio material
+    subgraph MP["mattpocock/skills：開發 / build"]
+        direction LR
+        GW["grill-with-docs"] --> TS["to-spec"] --> TT["to-tickets"] --> IM["implement"] --> CR["code-review"] --> PR["pr"] --> RE["retro"]
+    end
+
+    RE --> RO["review-outcome<br/>上線後回顧 / review"]
+    RO -- "新痛點 / new pain points" --> FI
+    RO -. "素材 / material" .-> PS["project-story<br/>作品集 / portfolio"]
+    SI -. "素材 / material" .-> PS
 ```
 
-開發階段可以搭配任何流程，例如 [mattpocock/skills](https://github.com/mattpocock/skills)。
-The build stage works with any workflow, for example [mattpocock/skills](https://github.com/mattpocock/skills).
+- **實線**是主要流程：一個點子從發想、規劃、開發到上線回顧，回顧發現的新痛點再回到發想，形成一個圈。
+- **虛線**是素材來源：`project-story` 讀前面各步驟留下的紀錄，隨時都能整理成作品集。
+- 開發階段不一定要用 Matt Pocock 的 skills，換成任何流程都可以。
+
+- **Solid arrows** are the main flow: an idea goes from ideation and shaping through building to a post-launch review, whose new pain points feed the next round.
+- **Dotted arrows** are inputs: `project-story` reads the records the other steps leave behind.
+- The build stage works with any workflow, not only Matt Pocock's skills.
 
 ## Skills
 
