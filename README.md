@@ -7,7 +7,7 @@
 由毒舌產品魔法師「奎爾」帶路 🧙
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-0F6E56.svg)](LICENSE)
-[![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-D97757.svg)](#快速安裝)
+[![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-D97757.svg)](#怎麼用)
 [![Skills](https://img.shields.io/badge/skills-5-1D9E75.svg)](#五個-skill)
 [![Language](https://img.shields.io/badge/%E8%AA%9E%E8%A8%80-%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-BA7517.svg)](#)
 
@@ -21,17 +21,11 @@
   <img src="https://raw.githubusercontent.com/minuet878-prog/product-loop-skills/assets/loop.png" alt="find-ideas、shape-idea、開發、review-outcome 組成的迴圈，project-story 從旁整理作品集" width="900">
 </p>
 
-## 快速安裝
+## 怎麼用
 
-在 Claude Code 裡輸入一行，五個 skill 一次裝好：
+這是一個 Claude Code plugin，一次包含五個 skill。上架到 Claude 的 plugin 目錄後，搜尋「Product Loop」即可取得。
 
-```
-/plugin install product-loop --marketplace minuet878-prog/product-loop-skills
-```
-
-裝好之後直接說「幫我想新功能」「這個點子我講不清楚」「這個功能上線一個月了，成效如何」，對應的 skill 就會啟動；也可以用 `/product-loop:find-ideas` 這類指令直接叫出來。
-
-其他安裝方式見[下方](#其他安裝方式)。
+裝好之後直接說「幫我想新功能」「這個點子我講不清楚」「這個功能上線一個月了，成效如何」，對應的 skill 就會啟動。
 
 ## 認識奎爾
 
@@ -86,46 +80,8 @@
 
 ## 不需要固定資料夾
 
-- **使用者輪廓**：先用 AI 已經知道的資訊（聊天記憶、`CLAUDE.md`），再讀 `~/product-loop/user-profile.md`，都沒有才問你兩個問題。
+- **使用者輪廓**：先用 AI 已經知道的資訊（聊天記憶、專案說明），再讀 `~/product-loop/user-profile.md`，都沒有才問你兩個問題。
 - **點子清單**：第一次使用時由你選擇放在哪裡，可以是本機、雲端同步資料夾、透過連接器存到 Google Docs 或 Notion，或只在對話中貼上。
-
-## 其他安裝方式
-
-<details>
-<summary>舊版 Claude Code（2.1.275 以前）</summary>
-
-```
-/plugin marketplace add minuet878-prog/product-loop-skills
-/plugin install product-loop@product-loop-skills
-```
-
-之後用 `/plugin marketplace update product-loop-skills` 更新。
-
-</details>
-
-<details>
-<summary>迴圈圖的 Mermaid 原始碼</summary>
-
-下面是同一張圖的 Mermaid 版本，方便修改。
-
-```mermaid
-flowchart LR
-    FI["find-ideas<br/>找點子"] --> SI["shape-idea<br/>想清楚"]
-    SI --> GW
-
-    subgraph MP["mattpocock/skills：開發"]
-        direction LR
-        GW["grill-with-docs"] --> TS["to-spec"] --> TT["to-tickets"] --> IM["implement"] --> CR["code-review"] --> PR["pr"] --> RE["retro"]
-    end
-
-    RE --> RO["review-outcome<br/>上線後回顧"]
-    RO -- "新痛點" --> FI
-    RO -. "素材" .-> PS["project-story<br/>作品集"]
-    SI -. "素材" .-> PS
-    IP["idea-potion<br/>魔藥工坊"] -- "熬出點子" --> FI
-```
-
-</details>
 
 ## 授權
 

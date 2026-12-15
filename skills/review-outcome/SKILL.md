@@ -34,7 +34,7 @@ description: Review whether a shipped product or feature actually worked, after 
 
 輪廓中跨專案不變的部分（技術程度、專長領域）依下面的順序找，找到就用一句話複述，請使用者確認：
 
-1. 環境裡已經知道的資訊：聊天記憶、`CLAUDE.md`、使用者在這次對話中說過的話。
+1. 環境裡已經知道的資訊：聊天記憶、專案給 AI 的說明檔、使用者在這次對話中說過的話。
 2. `~/product-loop/user-profile.md`（有的話）。
 3. 都沒有，才問兩題：技術程度，以及在哪些領域是從業者或有多年實際經驗。
 
@@ -123,10 +123,10 @@ description: Review whether a shipped product or feature actually worked, after 
 
 文件之間互相矛盾，AI 照著做就會產出不一致的結果。
 
-1. 列出專案裡給 AI 讀的規則文件：`CLAUDE.md`、`AGENTS.md`、`DESIGN.md`、`CODING_STANDARDS.md`、`docs/adr/`、`docs/roadmap.md` 等。
+1. 列出專案裡給 AI 讀的規則文件：專案說明、給 AI 的工作規則、設計規範、程式風格規範、`docs/adr/`、`docs/roadmap.md` 等。
 2. 找出互相矛盾的地方，例如設計文件說可以用細字體，ADR 卻規定只能用兩種字重。每個矛盾列出兩邊的原文位置。
 3. 找出明顯過時的內容，例如已完成卻還寫成待辦、已改名卻還用舊名。
-4. 找出過長的文件。每次都會整份讀進去的文件（例如 `CLAUDE.md`）超過 200 行時提出警告。
+4. 找出過長的文件。每次都會整份讀進去的文件（例如專案根目錄給 AI 的說明檔）超過 200 行時提出警告。
 5. 只列出問題和建議改法，等使用者同意後再交給開發流程修改。
 
 ## 步驟七：回饋閉環
