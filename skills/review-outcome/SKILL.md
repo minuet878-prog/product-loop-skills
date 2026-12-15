@@ -35,7 +35,7 @@ description: Review whether a shipped product or feature actually worked, after 
 輪廓中跨專案不變的部分（技術程度、專長領域）依下面的順序找，找到就用一句話複述，請使用者確認：
 
 1. 環境裡已經知道的資訊：聊天記憶、`CLAUDE.md`、使用者在這次對話中說過的話。
-2. `~/.claude/user-profile.md`（有的話）。
+2. `~/product-loop/user-profile.md`（有的話）。
 3. 都沒有，才問兩題：技術程度，以及在哪些領域是從業者或有多年實際經驗。
 
 ### 存檔

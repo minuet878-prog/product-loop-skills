@@ -86,7 +86,7 @@
 
 ## 不需要固定資料夾
 
-- **使用者輪廓**：先用 AI 已經知道的資訊（聊天記憶、`CLAUDE.md`），再讀 `~/.claude/user-profile.md`，都沒有才問你兩個問題。
+- **使用者輪廓**：先用 AI 已經知道的資訊（聊天記憶、`CLAUDE.md`），再讀 `~/product-loop/user-profile.md`，都沒有才問你兩個問題。
 - **點子清單**：第一次使用時由你選擇放在哪裡，可以是本機、雲端同步資料夾、透過連接器存到 Google Docs 或 Notion，或只在對話中貼上。
 
 ## 其他安裝方式
@@ -100,24 +100,6 @@
 ```
 
 之後用 `/plugin marketplace update product-loop-skills` 更新。
-
-</details>
-
-<details>
-<summary>skills CLI（也支援 Claude Code 以外的 agent）</summary>
-
-```bash
-npx skills add minuet878-prog/product-loop-skills --skill '*' -g -a claude-code -y
-```
-
-想裝到其他 agent，把 `-a claude-code` 換掉或拿掉；只想裝其中一個，把 `'*'` 換成 skill 名稱。
-
-</details>
-
-<details>
-<summary>手動複製</summary>
-
-把 `skills/` 底下的資料夾複製到 `~/.claude/skills/`。
 
 </details>
 

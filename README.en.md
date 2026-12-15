@@ -86,7 +86,7 @@ I build my own products with Matt Pocock's skills (grill-with-docs â†’ to-spec â
 
 ## No fixed folder
 
-- **User profile**: the skills first use what the agent already knows (chat memory, `CLAUDE.md`), then `~/.claude/user-profile.md`, and only then ask you two questions.
+- **User profile**: the skills first use what the agent already knows (chat memory, `CLAUDE.md`), then `~/product-loop/user-profile.md`, and only then ask you two questions.
 - **Idea list**: on first use you choose where it lives: local, a cloud-synced folder, a Google Doc or Notion page via connector, or pasted in chat.
 
 ## Other install options
@@ -100,24 +100,6 @@ I build my own products with Matt Pocock's skills (grill-with-docs â†’ to-spec â
 ```
 
 Update later with `/plugin marketplace update product-loop-skills`.
-
-</details>
-
-<details>
-<summary>skills CLI (works with other agents too)</summary>
-
-```bash
-npx skills add minuet878-prog/product-loop-skills --skill '*' -g -a claude-code -y
-```
-
-For other agents, change or drop `-a claude-code`; to install one skill, replace `'*'` with its name.
-
-</details>
-
-<details>
-<summary>Copy manually</summary>
-
-Copy the folders under `skills/` into `~/.claude/skills/`.
 
 </details>
 

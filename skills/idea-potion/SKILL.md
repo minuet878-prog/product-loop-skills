@@ -35,7 +35,7 @@ description: A potion workshop for ideas. Use when the user wants to drop an obs
 
 ### 使用者輪廓
 
-依序找：環境裡已經知道的資訊（聊天記憶、`CLAUDE.md`、這次對話中說過的話）→ `~/.claude/user-profile.md` → 都沒有才問兩題（技術程度、專長領域）。找到就用一句話複述確認。這個 skill 很輕量，輪廓不完整也可以先開始，用到時再問。
+依序找：環境裡已經知道的資訊（聊天記憶、`CLAUDE.md`、這次對話中說過的話）→ `~/product-loop/user-profile.md` → 都沒有才問兩題（技術程度、專長領域）。找到就用一句話複述確認。這個 skill 很輕量，輪廓不完整也可以先開始，用到時再問。
 
 ### 材料櫃與配方書放哪裡
 

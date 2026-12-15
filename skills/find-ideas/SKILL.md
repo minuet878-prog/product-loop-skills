@@ -38,10 +38,10 @@ description: Structured product ideation, for a brand-new product or a new featu
 輪廓中跨專案不變的部分（技術程度、專長領域）依下面的順序找，找到就用一句話複述，請使用者確認：
 
 1. 環境裡已經知道的資訊：聊天記憶、`CLAUDE.md`、使用者在這次對話中說過的話。
-2. `~/.claude/user-profile.md`（有的話）。這是 Claude Code 的設定資料夾，任何裝了 Claude Code 的電腦都有。
+2. `~/product-loop/user-profile.md`（有的話）。這是使用者家目錄下的一般資料夾，不存在時就建立。
 3. 都沒有，才問兩題：技術程度（沒寫過程式／學過基礎語法／做過小專案／專業開發者），以及在哪些領域是從業者或有多年實際經驗。
 
-確認或問完後，能寫檔就更新 `~/.claude/user-profile.md`；不能寫檔就在對話中輸出輪廓，請使用者自己保存。不要寫死任何其他資料夾。
+確認或問完後，能寫檔就更新 `~/product-loop/user-profile.md`；不能寫檔就在對話中輸出輪廓，請使用者自己保存。不要寫死任何其他資料夾。
 
 ### 點子清單
 
@@ -51,8 +51,8 @@ description: Structured product ideation, for a brand-new product or a new featu
 
 | 選項 | 適合 | 做法 |
 | --- | --- | --- |
-| 本機 | 只用一台電腦 | 存成 `~/.claude/ideas.md` |
-| 雲端同步資料夾 | 用多台電腦、不想學 git | 問使用者用哪個服務（iCloud Drive／Google Drive／Dropbox），把清單放進該服務在電腦上的資料夾，並在 `~/.claude/ideas.md` 建一個符號連結指向它。符號連結像桌面捷徑：讀寫的是 `~/.claude/ideas.md`，內容實際存在雲端。建立前先說明要做什麼，取得使用者同意。 |
+| 本機 | 只用一台電腦 | 存成 `~/product-loop/ideas.md` |
+| 雲端同步資料夾 | 用多台電腦、不想學 git | 問使用者用哪個服務（iCloud Drive／Google Drive／Dropbox），把清單放進該服務在電腦上的資料夾，並把完整路徑記進輪廓的「點子清單位置」。建立檔案前先說明要放在哪裡，取得使用者同意。 |
 | 雲端文件 | 同時用 claude.ai 聊天和 Claude Code | 透過 Google Docs 或 Notion 的連接器讀寫一份文件。還沒有連接器時，告訴使用者需要先連接哪一個；連好前先用「只在對話中」。 |
 | 只在對話中 | 不想設定任何東西 | 開始時請使用者貼上清單，結束時輸出完整的更新版，提醒他保存。 |
 | 自訂位置 | 已經有 git repo 或其他習慣的地方 | 照使用者給的位置 |

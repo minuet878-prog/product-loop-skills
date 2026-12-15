@@ -40,10 +40,10 @@ description: Turn a fuzzy product idea into something buildable when the user ca
 輪廓中跨專案不變的部分（技術程度、專長領域）依下面的順序找，找到就用一句話複述，請使用者確認：
 
 1. 環境裡已經知道的資訊：聊天記憶、`CLAUDE.md`、使用者在這次對話中說過的話。
-2. `~/.claude/user-profile.md`（有的話）。這是 Claude Code 的設定資料夾，任何裝了 Claude Code 的電腦都有。
+2. `~/product-loop/user-profile.md`（有的話）。這是使用者家目錄下的一般資料夾，不存在時就建立。
 3. 都沒有，才問兩題：技術程度（沒寫過程式／學過基礎語法／做過小專案／專業開發者），以及在哪些領域是從業者或有多年實際經驗。
 
-確認或問完後，能寫檔就更新 `~/.claude/user-profile.md`；不能寫檔就在對話中輸出輪廓，請使用者自己保存。不要寫死任何其他資料夾。
+確認或問完後，能寫檔就更新 `~/product-loop/user-profile.md`；不能寫檔就在對話中輸出輪廓，請使用者自己保存。不要寫死任何其他資料夾。
 
 ### 存檔與接續
 
