@@ -41,15 +41,26 @@ Quill (奎爾) is a witty, slightly sharp-tongued product wizard who walks you t
 
 For more magic, pair it with [Quill's workshop (quill-workshop)](https://github.com/minuet878-prog/quill-workshop): an 8-bit pixel-art theme for Claude whose scene changes with the spell being cast.
 
-Used together, the whole loop plays out as a dream, with nothing to set up:
+Used together, the whole loop plays out as a dream, with nothing to set up.
 
-| Stage | What you see |
-| :-- | :-- |
-| `idea-potion`, `find-ideas`, `shape-idea` | The workshop opens, with the scene of the spell being cast |
-| You agree to start building | The eyes close, and a summary of the idea is handed over to a new session |
-| Development (not part of these skills) | A black-and-white bit world |
-| Development ends | Day breaks, and the workshop wakes |
-| `review-outcome`, `project-story` | Back in the workshop for the second half of the loop |
+#### The passages
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/minuet878-prog/quill-workshop/main/assets/dream.png" alt="Four moments of the passages: eyelids closing over the workshop, the black-and-white bit world, eyes opening, and daybreak" width="720">
+  <br>
+  <sub>Top left: eyes closing in the workshop · Top right: the bit world · Bottom left: eyes opening · Bottom right: daybreak</sub>
+</p>
+
+| | Stage | When it happens | What you see |
+| :-- | :-- | :-- | :-- |
+| 1 | **The workshop opens** | You use any of the five skills | The app's own look gives way to Quill's workshop, with the scene of that skill's spell |
+| 2 | **Eyes close** | You agree to start building at the end of `shape-idea`, or type a development skill such as `/grill-with-docs`, `/to-spec` or `/implement` in the workshop | Heavy eyelids close over about 4 seconds, and the workshop goes dark |
+| 3 | **Hand-over** | While the eyes close | Claude writes a brief with the scope, success criteria and known pitfalls, opens a new session, and the screen follows it there |
+| 4 | **The bit world** | The new session starts | A black-and-white computer world boots up, made for building |
+| 5 | **Daybreak** | `/retro` finishes, or you press 醒來 (wake) | The eyes open to daylight, and the workshop wakes within a few seconds |
+| 6 | **Back in the workshop** | You return to the first session | Two buttons above the prompt start `review-outcome` or `project-story` |
+
+New pain points from `review-outcome` can go back into `find-ideas` for the next round.
 
 Without the theme, the five skills work exactly the same. See [how the two fit together](docs/workshop-integration.md) (Traditional Chinese).
 

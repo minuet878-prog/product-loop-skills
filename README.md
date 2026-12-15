@@ -41,15 +41,26 @@
 
 想要更有魔法感，可以搭配 [奎爾的工坊（quill-workshop）](https://github.com/minuet878-prog/quill-workshop)：一套 8-bit 像素風的 Claude 介面主題，場景會跟著正在施展的咒語切換。
 
-兩個一起使用時，整個迴圈會演成一場夢，不需要設定：
+兩個一起使用時，整個迴圈會演成一場夢，不需要設定。
 
-| 階段 | 畫面 |
-| :-- | :-- |
-| `idea-potion`、`find-ideas`、`shape-idea` | 工坊開門，場景換成對應的咒語 |
-| 同意進入開發 | 眼皮闔上，點子摘要交接到新的 session |
-| 開發（不在這五個 skill 裡） | 黑白的位元世界 |
-| 開發結束 | 天亮，原本的工坊醒來 |
-| `review-outcome`、`project-story` | 回到工坊，接上迴圈的後半段 |
+#### 過場流程
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/minuet878-prog/quill-workshop/main/assets/dream.png" alt="過場的四個畫面：眼皮在工坊裡闔上、黑白的位元世界、睜開眼睛、天亮" width="720">
+  <br>
+  <sub>左上：在工坊裡闔眼 · 右上：位元世界 · 左下：睜開眼睛 · 右下：天亮了</sub>
+</p>
+
+| | 階段 | 什麼時候發生 | 你會看到 |
+| :-- | :-- | :-- | :-- |
+| 1 | **工坊開門** | 使用五個 skill 的任何一個 | 一般畫面變成奎爾的工坊，場景換成那個 skill 的咒語 |
+| 2 | **闔眼** | `shape-idea` 收尾後你同意進入開發，或在工坊裡輸入 `/grill-with-docs`、`/to-spec`、`/implement` 等開發用的 skill | 眼皮越來越重，約 4 秒後闔上，工坊熄燈 |
+| 3 | **交接** | 闔眼的同時 | Claude 把點子的範圍、成功標準和已知的坑寫成簡報，開一個新的 session，畫面自動切過去 |
+| 4 | **位元世界** | 新 session 開始 | 黑白的電腦世界開機，在這裡專心開發 |
+| 5 | **天亮** | `/retro` 做完，或按「醒來」 | 睜開眼睛，天亮了；原本的工坊也在幾秒內醒來 |
+| 6 | **回到工坊** | 回到原本的 session | 輸入框上方出現「回溯鏡：看成果」和「吟遊詩：寫故事」，按下就開始 `review-outcome` 或 `project-story` |
+
+`review-outcome` 找到的新痛點，可以再帶回 `find-ideas`，開始下一輪。
 
 沒有主題時，五個 skill 的用法和結果完全一樣。兩者怎麼接在一起，見 [整合說明](docs/workshop-integration.md)。
 
