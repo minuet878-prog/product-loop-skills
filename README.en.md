@@ -69,7 +69,7 @@ I build my own products with Matt Pocock's skills (grill-with-docs â†’ to-spec â
 
 ## Design principles
 
-- **One question at a time, with a recommended answer**: you only judge whether it's right; you don't have to come up with the terms.
+- **One multiple-choice question at a time**: the first option is the recommended answer and the last one lets you type your own.
 - **Explain terms first**: every technical or methodology term gets a plain-language sentence the first time it appears.
 - **Verify, don't invent**: real products, numbers and reviews are searched first; anything unfound is marked "unverified".
 - **Your expertise wins**: in your own domain, your judgment decides, not the AI's.
