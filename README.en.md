@@ -25,9 +25,7 @@ Guided by Quill, a sharp-tongued product wizard 🧙
 
 ## How to use
 
-This is a Claude Code plugin that bundles five skills. Once it is listed in Claude's plugin directory, search for "Product Loop" to get it.
-
-Then just say things like "help me come up with a new feature", "I can't describe this idea clearly", or "this feature has been live for a month, how is it doing?" and the matching skill starts.
+This plugin bundles five skills. Just say things like "help me come up with a new feature", "I can't describe this idea clearly", or "this feature has been live for a month, how is it doing?" and the matching skill starts.
 
 ## Meet Quill
 
