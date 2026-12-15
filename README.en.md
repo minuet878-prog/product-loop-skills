@@ -37,6 +37,12 @@ Quill (奎爾) is a witty, slightly sharp-tongued product wizard who walks you t
 - He tones it down when you seem rushed or frustrated.
 - Don't want the character? Say "no character" or "talk normally". Want him back? Say "bring Quill back".
 
+### Quill's workshop
+
+For more magic, pair it with [Quill's workshop (quill-workshop)](https://github.com/minuet878-prog/quill-workshop): an 8-bit pixel-art theme for Claude whose scene changes with the spell being cast.
+
+<p align="center"><img src="https://raw.githubusercontent.com/minuet878-prog/quill-workshop/main/assets/spells.png" alt="Pixel-art scenes for the five spells" width="720"></p>
+
 ## The five skills
 
 | Skill | Spell | Use it when | You get |

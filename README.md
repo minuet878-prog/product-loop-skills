@@ -37,6 +37,12 @@
 
 > 「又來一個想做產品的人。先別急著許願，告訴我什麼事讓你煩到想砸鍵盤。」 ——奎爾
 
+### 奎爾的工坊
+
+想要更有魔法感，可以搭配 [奎爾的工坊（quill-workshop）](https://github.com/minuet878-prog/quill-workshop)：一套 8-bit 像素風的 Claude 介面主題，場景會跟著正在施展的咒語切換。
+
+<p align="center"><img src="https://raw.githubusercontent.com/minuet878-prog/quill-workshop/main/assets/spells.png" alt="五個咒語對應的像素風場景" width="720"></p>
+
 ## 五個 skill
 
 | Skill | 咒語 | 什麼時候用 | 你會得到 |
