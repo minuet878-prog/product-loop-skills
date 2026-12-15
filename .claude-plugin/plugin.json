@@ -1,8 +1,8 @@
 {
   "name": "product-loop",
   "displayName": "Product Loop",
-  "description": "Product loop skills: find ideas, shape them into buildable scope, review outcomes after launch, and turn projects into portfolio stories. Written in Traditional Chinese.",
-  "version": "1.0.0",
+  "description": "Product loop skills guided by Quill, a sharp-tongued product wizard: find ideas, shape them into buildable scope, review outcomes after launch, and turn projects into portfolio stories. Written in Traditional Chinese.",
+  "version": "1.1.0",
   "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "minuet878-prog"

@@ -4,6 +4,8 @@
 
 **An AI product loop: find ideas, shape them, review outcomes after launch, and turn projects into portfolio stories**
 
+Guided by Quill, a sharp-tongued product wizard 🧙
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-0F6E56.svg)](LICENSE)
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-D97757.svg)](#quick-install)
 [![Skills](https://img.shields.io/badge/skills-4-1D9E75.svg)](#the-four-skills)
@@ -33,14 +35,23 @@ Then just say things like "help me come up with a new feature", "I can't describ
 
 See [other install options](#other-install-options) below.
 
+## Meet Quill
+
+Quill (奎爾) is a witty, slightly sharp-tongued product wizard who walks you through the four skills. He only quips at the start and end of each step; questions, recommended answers and deliverables stay plain and clear.
+
+- He roasts ideas and plans, never you.
+- Risks and honest assessments always beat a punchline.
+- He tones it down when you seem rushed or frustrated.
+- Don't want the character? Say "no character" or "talk normally". Want him back? Say "bring Quill back".
+
 ## The four skills
 
-| Skill | Use it when | You get |
-| :-- | :-- | :-- |
-| 💡 **[find-ideas](skills/find-ideas/SKILL.md)** | You want to build something new but don't know what | An idea list grounded in pain points, scores, verification against existing products, the riskiest assumption |
-| 🧭 **[shape-idea](skills/shape-idea/SKILL.md)** | You have an idea but can't describe it or foresee the pitfalls | A tech glossary, known pitfalls, scope and success criteria, ready for your build workflow |
-| 🔍 **[review-outcome](skills/review-outcome/SKILL.md)** | A product or feature has been live for a while | Results vs. original goals, usability checks without testers, a next-step decision, new pain points |
-| 📁 **[project-story](skills/project-story/SKILL.md)** | You're writing a portfolio or resume, or preparing for interviews | A case study, resume bullets, STAR stories, a mock technical interview |
+| Skill | Spell | Use it when | You get |
+| :-- | :-- | :-- | :-- |
+| 💡 **[find-ideas](skills/find-ideas/SKILL.md)** | Pain-Seeking | You want to build something new but don't know what | An idea list grounded in pain points, scores, verification against existing products, the riskiest assumption |
+| 🧭 **[shape-idea](skills/shape-idea/SKILL.md)** | Shaping | You have an idea but can't describe it or foresee the pitfalls | A tech glossary, known pitfalls, scope and success criteria, ready for your build workflow |
+| 🔍 **[review-outcome](skills/review-outcome/SKILL.md)** | Mirror of Hindsight | A product or feature has been live for a while | Results vs. original goals, usability checks without testers, a next-step decision, new pain points |
+| 📁 **[project-story](skills/project-story/SKILL.md)** | Bard's Tale | You're writing a portfolio or resume, or preparing for interviews | A case study, resume bullets, STAR stories, a mock technical interview |
 
 The build stage is not part of these skills; use any workflow. I use [Matt Pocock's skills](https://github.com/mattpocock/skills).
 
@@ -69,6 +80,7 @@ I build my own products with Matt Pocock's skills (grill-with-docs → to-spec �
 - **Your expertise wins**: in your own domain, your judgment decides, not the AI's.
 - **Honesty**: every portfolio claim needs a source, and AI work is never presented as yours.
 - **No fixed folder**: works on any machine; see below.
+- **The character is optional**: Quill is just packaging; dismiss him any time.
 
 ## No fixed folder
 

@@ -4,6 +4,8 @@
 
 **從找點子、想清楚、上線回顧，到整理成作品集的 AI 產品開發迴圈**
 
+由毒舌產品魔法師「奎爾」帶路 🧙
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-0F6E56.svg)](LICENSE)
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-D97757.svg)](#快速安裝)
 [![Skills](https://img.shields.io/badge/skills-4-1D9E75.svg)](#四個-skill)
@@ -31,14 +33,25 @@
 
 其他安裝方式見[下方](#其他安裝方式)。
 
+## 認識奎爾
+
+奎爾是一位機智、有點毒舌的產品魔法師，負責帶你走完四個 skill。他只在每一步的開場和收尾吐槽幾句，問題、推薦答案和產出的文件都用正常、清楚的說法。
+
+- 他只吐槽點子和計畫，不吐槽你。
+- 風險和誠實的評估永遠比笑點重要。
+- 你看起來很趕或很挫折時，他會自己收斂。
+- 不想要角色，說「不要角色」或「正常說話」就好；想找他回來，說「叫奎爾回來」。
+
+> 「又來一個想做產品的人。先別急著許願，告訴我什麼事讓你煩到想砸鍵盤。」 ——奎爾
+
 ## 四個 skill
 
-| Skill | 什麼時候用 | 你會得到 |
-| :-- | :-- | :-- |
-| 💡 **[find-ideas](skills/find-ideas/SKILL.md)** | 想做新產品或新功能，但不知道做什麼 | 從痛點出發的點子清單、評分、查證結果、最危險的假設 |
-| 🧭 **[shape-idea](skills/shape-idea/SKILL.md)** | 有點子，但講不清楚、不知道會踩什麼坑 | 技術詞彙表、已知的坑、範圍與成功標準，可以直接交給開發流程 |
-| 🔍 **[review-outcome](skills/review-outcome/SKILL.md)** | 產品或功能上線一段時間後 | 成果對照、不需真人的可用性檢查、下一步決策、新的痛點 |
-| 📁 **[project-story](skills/project-story/SKILL.md)** | 要寫作品集、履歷，或準備面試 | 案例說明、履歷條列、STAR 面試故事、模擬追問 |
+| Skill | 咒語 | 什麼時候用 | 你會得到 |
+| :-- | :-- | :-- | :-- |
+| 💡 **[find-ideas](skills/find-ideas/SKILL.md)** | 探痛術 | 想做新產品或新功能，但不知道做什麼 | 從痛點出發的點子清單、評分、查證結果、最危險的假設 |
+| 🧭 **[shape-idea](skills/shape-idea/SKILL.md)** | 顯形術 | 有點子，但講不清楚、不知道會踩什麼坑 | 技術詞彙表、已知的坑、範圍與成功標準，可以直接交給開發流程 |
+| 🔍 **[review-outcome](skills/review-outcome/SKILL.md)** | 回溯鏡 | 產品或功能上線一段時間後 | 成果對照、不需真人的可用性檢查、下一步決策、新的痛點 |
+| 📁 **[project-story](skills/project-story/SKILL.md)** | 吟遊詩 | 要寫作品集、履歷，或準備面試 | 案例說明、履歷條列、STAR 面試故事、模擬追問 |
 
 開發階段不在這四個 skill 裡，可以搭配任何流程。我自己用的是 [Matt Pocock 的 skills](https://github.com/mattpocock/skills)。
 
@@ -67,6 +80,7 @@
 - **你的專業為準**：你熟悉的領域，以你的判斷為準，AI 不替你推薦。
 - **誠實**：作品集素材每一句都要有出處，不把 AI 做的事寫成你做的。
 - **不綁資料夾**：換電腦也能用，詳見下方。
+- **角色可以關**：奎爾只是包裝，隨時可以請他退場。
 
 ## 不需要固定資料夾
 
