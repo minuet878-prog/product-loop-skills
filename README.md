@@ -6,6 +6,7 @@
 
 由毒舌產品魔法師「奎爾」帶路 🧙
 
+[![Claude 目錄](https://img.shields.io/badge/Claude%20%E7%9B%AE%E9%8C%84-Product%20Loop-7F77DD.svg)](https://claude.ai/customize/plugins/id/c04b1cac-74fe-44e4-a29e-0d1f7a85e33a%40anthropic-plugin-directory)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0F6E56.svg)](LICENSE)
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-D97757.svg)](#怎麼用)
 [![Skills](https://img.shields.io/badge/skills-5-1D9E75.svg)](#五個-skill)
@@ -23,7 +24,7 @@
 
 ## 怎麼用
 
-這個 plugin 包含五個 skill。直接說「幫我想新功能」「這個點子我講不清楚」「這個功能上線一個月了，成效如何」，對應的 skill 就會啟動。
+這個 plugin 包含五個 skill，已上架 [Claude 的 plugin 目錄](https://claude.ai/customize/plugins/id/c04b1cac-74fe-44e4-a29e-0d1f7a85e33a%40anthropic-plugin-directory)。直接說「幫我想新功能」「這個點子我講不清楚」「這個功能上線一個月了，成效如何」，對應的 skill 就會啟動。
 
 ## 認識奎爾
 

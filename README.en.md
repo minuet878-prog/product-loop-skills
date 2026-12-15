@@ -6,6 +6,7 @@
 
 Guided by Quill, a sharp-tongued product wizard 🧙
 
+[![Claude directory](https://img.shields.io/badge/Claude%20directory-Product%20Loop-7F77DD.svg)](https://claude.ai/customize/plugins/id/c04b1cac-74fe-44e4-a29e-0d1f7a85e33a%40anthropic-plugin-directory)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0F6E56.svg)](LICENSE)
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-D97757.svg)](#how-to-use)
 [![Skills](https://img.shields.io/badge/skills-5-1D9E75.svg)](#the-five-skills)
@@ -25,7 +26,7 @@ Guided by Quill, a sharp-tongued product wizard 🧙
 
 ## How to use
 
-This plugin bundles five skills. Just say things like "help me come up with a new feature", "I can't describe this idea clearly", or "this feature has been live for a month, how is it doing?" and the matching skill starts.
+This plugin bundles five skills and is listed in [Claude's plugin directory](https://claude.ai/customize/plugins/id/c04b1cac-74fe-44e4-a29e-0d1f7a85e33a%40anthropic-plugin-directory). Just say things like "help me come up with a new feature", "I can't describe this idea clearly", or "this feature has been live for a month, how is it doing?" and the matching skill starts.
 
 ## Meet Quill
 
