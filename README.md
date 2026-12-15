@@ -1,33 +1,49 @@
-# skills
+# product-loop-skills
 
-My personal agent skills for Claude Code and other agents that read `SKILL.md`.
+給 Claude Code 等 AI agent 用的產品開發 skills：從找點子、把點子想清楚，到上線後回顧，最後整理成作品集。Skill 內文為繁體中文。
+
+Agent skills for Claude Code and other agents that read `SKILL.md`: find ideas, shape them into something buildable, review outcomes after launch, and turn projects into portfolio material. The skills are written in Traditional Chinese.
+
+## 迴圈 / The loop
+
+```
+find-ideas → shape-idea → （開發 / build）→ review-outcome
+    ↑                                           │
+    └──────────── 新的痛點 / new pain points ───┘
+
+project-story：任何階段都能把專案整理成作品集 / turn any project into portfolio material
+```
+
+開發階段可以搭配任何流程，例如 [mattpocock/skills](https://github.com/mattpocock/skills)。
+The build stage works with any workflow, for example [mattpocock/skills](https://github.com/mattpocock/skills).
 
 ## Skills
 
-They form one loop: **find-ideas → shape-idea → (build, e.g. with [mattpocock/skills](https://github.com/mattpocock/skills)) → review-outcome → back to find-ideas**, with **project-story** turning any project into portfolio material.
+| Skill | 用途 | What it does |
+| --- | --- | --- |
+| [find-ideas](skills/find-ideas/SKILL.md) | 從痛點出發發想新產品或新功能：JTBD、發散、評分、查證、找出最危險的假設。有 WIP 上限關卡，避免新點子疊在沒做完的工作上。所有點子存在一份清單，位置由使用者選。 | Structured ideation from pain points (JTBD), diverge, score, verify against existing products, find the riskiest assumption. A WIP limit gate keeps new ideas from piling onto unfinished work. Every idea goes into one list stored where the user chooses. |
+| [shape-idea](skills/shape-idea/SKILL.md) | 把模糊的點子變成可以動手做的範圍：分清楚領域與技術、找參照物、反向訪談、技術詞彙表、已知的坑與事前驗屍、範圍與成功標準（真的要上線時加上第一批使用者與收入模式）、spike。進度存在 `docs/shape-idea.md`，可以中斷後接續。 | Turns a fuzzy idea into buildable scope: domain vs. tech, references, interview, tech glossary, known pitfalls and pre-mortem, scope and success criteria (plus first users and revenue for real products), spikes. Saves progress to `docs/shape-idea.md` so it can resume. |
+| [review-outcome](skills/review-outcome/SKILL.md) | 上線後回顧：對照當初的成功標準、不需要真人的可用性檢查（自動化無障礙檢查、啟發式評估、認知走查）、找根本原因、決定下一步、檢查自己是否理解 AI 寫的功能、檢查文件是否互相矛盾，並把新痛點送回點子清單。 | Post-launch review: compare with the original success criteria, usability checks that need no testers (automated accessibility scan, heuristic evaluation, cognitive walkthrough), root causes, next step, check the user understands AI-written features, check docs for contradictions, feed new pain points back. |
+| [project-story](skills/project-story/SKILL.md) | 把專案誠實地整理成案例說明、履歷條列和 STAR 面試故事，釐清人與 AI 的分工，最後模擬技術面試追問。 | Turns a project into an honest case study, resume bullets and STAR stories, clarifies the human vs. AI division of work, then runs a mock technical interview. |
 
-| Skill | What it does |
-| --- | --- |
-| [find-ideas](skills/find-ideas/SKILL.md) | Structured ideation for a new product or feature: pain points (JTBD), diverge, score, verify against existing products, riskiest assumption, then hand off to `shape-idea`. Has a WIP limit gate so new ideas don't pile onto unfinished work. Keeps every idea in one list stored where the user chooses (local, cloud-synced folder, Google Doc/Notion via connector, or pasted in chat). |
-| [shape-idea](skills/shape-idea/SKILL.md) | Turns a fuzzy idea into something buildable: profile the user, split domain vs. tech, references, interview, tech glossary, known pitfalls and pre-mortem, scope and success criteria (plus first users and revenue model for real products), spike the unknowns. Saves progress to `docs/shape-idea.md`. |
-| [review-outcome](skills/review-outcome/SKILL.md) | Post-launch review: compare results with the original success criteria, usability checks that need no real testers (automated accessibility scan, heuristic evaluation, cognitive walkthrough), root causes, decide next step, check the user still understands AI-written features, check project docs for contradictions, and feed new pain points back to the idea list. |
-| [project-story](skills/project-story/SKILL.md) | Turns a project into an honest case study, resume bullets and STAR interview stories, clarifying who did what (human vs. AI), then runs a mock technical interview. |
-
-All skills are written in Traditional Chinese.
-
-## Install
+## 安裝 / Install
 
 ```bash
-npx skills add minuet878-prog/skills --skill find-ideas
-npx skills add minuet878-prog/skills --skill shape-idea
-npx skills add minuet878-prog/skills --skill review-outcome
-npx skills add minuet878-prog/skills --skill project-story
+npx skills add minuet878-prog/product-loop-skills --skill find-ideas
+npx skills add minuet878-prog/product-loop-skills --skill shape-idea
+npx skills add minuet878-prog/product-loop-skills --skill review-outcome
+npx skills add minuet878-prog/product-loop-skills --skill project-story
 ```
 
-Or copy the skill folders under `skills/` into `~/.claude/skills/`.
+也可以直接把 `skills/` 底下的資料夾複製到 `~/.claude/skills/`。
+Or copy the folders under `skills/` into `~/.claude/skills/`.
 
-No fixed folder is required. Both skills look for what the agent already knows about the user (chat memory, `CLAUDE.md`) and fall back to `~/.claude/user-profile.md`, which exists on any machine with Claude Code. To sync it across machines, keep `~/.claude/` in a dotfiles repo.
+## 不需要固定資料夾 / No fixed folder
 
-## Works with
+所有 skill 都會先用 AI 已經知道的資訊（聊天記憶、`CLAUDE.md`）來認識使用者，找不到才讀 `~/.claude/user-profile.md`，再找不到才問兩個問題。點子清單的位置在第一次使用時由使用者選擇：本機、雲端同步資料夾、透過連接器存到 Google Docs 或 Notion，或只在對話中貼上。
 
-`shape-idea` is meant for the stage before a repo exists. It hands off to [mattpocock/skills](https://github.com/mattpocock/skills) (`grill-me` during the interview step, `grill-with-docs` afterwards) when they are installed.
+Every skill first uses what the agent already knows about the user (chat memory, `CLAUDE.md`), then `~/.claude/user-profile.md`, and only then asks two questions. The idea list's location is chosen on first use: local, a cloud-synced folder, a Google Doc or Notion page via connector, or pasted in chat.
+
+## 授權 / License
+
+[MIT](LICENSE)
