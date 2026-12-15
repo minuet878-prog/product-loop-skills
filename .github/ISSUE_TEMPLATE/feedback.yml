@@ -1,0 +1,27 @@
+name: 使用回饋 / Feedback
+description: 分享你用了哪個 skill、哪裡好用、哪裡卡住 / Tell us how a skill worked for you
+labels: [feedback]
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: 哪個 skill / Which skill
+      options: [find-ideas, shape-idea, review-outcome, project-story]
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 你在做什麼 / What were you working on
+      description: 一兩句就好，例如「想幫自己的網站加功能」 / A sentence or two
+    validations:
+      required: true
+  - type: textarea
+    id: good
+    attributes:
+      label: 哪裡好用 / What worked
+  - type: textarea
+    id: stuck
+    attributes:
+      label: 哪裡卡住或不對 / What got stuck or felt wrong
+      description: 盡量貼上 AI 的原話 / Paste the agent's exact words if you can

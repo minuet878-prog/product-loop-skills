@@ -1,0 +1,25 @@
+name: 問題回報 / Bug report
+description: 安裝失敗、skill 沒有觸發、步驟跑錯 / Install fails, skill doesn't trigger, a step misbehaves
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Claude Code 版本 / Claude Code version
+      placeholder: claude --version
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: 安裝方式 / How you installed
+      options: [plugin, skills CLI, 手動複製 / manual copy]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 發生了什麼 / What happened
+      description: 你做了什麼、預期什麼、實際發生什麼 / What you did, what you expected, what happened
+    validations:
+      required: true
