@@ -19,7 +19,7 @@ Guided by Quill, a sharp-tongued product wizard 🧙
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/minuet878-prog/product-loop-skills/assets/loop.png" alt="A loop of find-ideas, shape-idea, build, and review-outcome, with project-story turning the records into a portfolio" width="900">
+  <img src="https://raw.githubusercontent.com/minuet878-prog/product-loop-skills/assets/loop.png" alt="A loop of find-ideas, shape-idea, build, and review-outcome; project-story turns the records into a portfolio, and ui-feel-skills supports shaping and building when there is a UI" width="900">
 </p>
 
 > The skills themselves are written in Traditional Chinese. Claude follows them in whatever language you chat in.
@@ -27,6 +27,31 @@ Guided by Quill, a sharp-tongued product wizard 🧙
 ## How to use
 
 This plugin bundles five skills and is listed in [Claude's plugin directory](https://claude.ai/customize/plugins/id/c04b1cac-74fe-44e4-a29e-0d1f7a85e33a%40anthropic-plugin-directory). Just say things like "help me come up with a new feature", "I can't describe this idea clearly", or "this feature has been live for a month, how is it doing?" and the matching skill starts.
+
+### How the loop runs
+
+| | Stage | With | Done when |
+| :-- | :-- | :-- | :-- |
+| 1 | **Collect sparks** | `idea-potion` | Scattered thoughts are on the ingredient shelf; do this any time |
+| 2 | **Find an idea** | `find-ideas` | One idea is chosen and you know its riskiest assumption |
+| 3 | **Shape it** | `shape-idea` | Scope and success criteria are settled. If there is a UI, `ui-feel` can help you pick a look you like |
+| 4 | **Build** | Your usual build workflow | Uncertain parts are tested first, then come the implementation questions, the spec and the build. If there is a UI, the three UI skills can join in |
+| 5 | **Review** | `review-outcome` | Results are checked against the success criteria and the next step is decided; new pain points go back to step 2 |
+| 6 | **Tell the story** | `project-story` | The work becomes portfolio and interview material; do this any time |
+
+You don't have to start from the top. Begin wherever you are.
+
+### Products with a UI: add the UI skills
+
+[ui-feel-skills](https://github.com/minuet878-prog/ui-feel-skills) is a separate, optional set of three skills for people who can't name what's wrong with a design:
+
+| Skill | Where in the loop | What it does |
+| :-- | :-- | :-- |
+| `ui-feel` | Shape, build | Lets you pick what you like from real apps, and turns "classier" or "it feels off" into options |
+| `ui-tryout` | Build | Builds one page, and rolls out after you have walked it |
+| `ui-trim` | Build | Gets your approval before on-screen text changes |
+
+Install it separately. Without it, or when an idea has no screens, the loop runs as usual.
 
 ## Meet Quill
 
@@ -55,14 +80,14 @@ Used together, the whole loop plays out as a dream, with nothing to set up.
 | :-- | :-- | :-- | :-- |
 | 1 | **The workshop opens** | You use any of the five skills | The app's own look gives way to Quill's workshop, with the scene of that skill's spell |
 | 2 | **Eyes close** | You agree to start building at the end of `shape-idea`, or type a development skill such as `/grill-with-docs`, `/to-spec` or `/implement` in the workshop | Heavy eyelids close over about 4 seconds, and the workshop goes dark |
-| 3 | **Hand-over** | While the eyes close | Claude writes a brief with the scope, success criteria and known pitfalls, opens a new session, and the screen follows it there |
-| 4 | **The bit world** | The new session starts | A black-and-white computer world boots up, made for building |
+| 3 | **Hand-over** | While the eyes close | Claude writes a brief with the scope, success criteria, known pitfalls, open implementation questions and your taste in UI, opens a new session, and the screen follows it there |
+| 4 | **The bit world** | The new session starts | A black-and-white computer world boots up; implementation details are asked here, and the building happens here |
 | 5 | **Daybreak** | `/retro` finishes, or you press 醒來 (wake) | The eyes open to daylight, and the workshop wakes within a few seconds |
 | 6 | **Back in the workshop** | You return to the first session | Two buttons above the prompt start `review-outcome` or `project-story` |
 
 New pain points from `review-outcome` can go back into `find-ideas` for the next round.
 
-Without the theme, the five skills work exactly the same. See [how the two fit together](docs/workshop-integration.md) (Traditional Chinese).
+With the workshop installed, `shape-idea` covers only what to build and why; technical terms and experiments move to the new session. Without the theme there is nowhere to hand over to, so `shape-idea` runs all of its own steps, and the other four skills work exactly the same. See [how the two fit together](docs/workshop-integration.md) (Traditional Chinese).
 
 <p align="center"><img src="https://raw.githubusercontent.com/minuet878-prog/quill-workshop/main/assets/spells.png" alt="Pixel-art scenes for the five spells" width="720"></p>
 

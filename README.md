@@ -19,12 +19,37 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/minuet878-prog/product-loop-skills/assets/loop.png" alt="find-ideas、shape-idea、開發、review-outcome 組成的迴圈，project-story 從旁整理作品集" width="900">
+  <img src="https://raw.githubusercontent.com/minuet878-prog/product-loop-skills/assets/loop.png" alt="find-ideas、shape-idea、開發、review-outcome 組成的迴圈；project-story 從旁整理作品集，ui-feel-skills 在有畫面時支援想清楚和開發兩段" width="900">
 </p>
 
 ## 怎麼用
 
 這個 plugin 包含五個 skill，已上架 [Claude 的 plugin 目錄](https://claude.ai/customize/plugins/id/c04b1cac-74fe-44e4-a29e-0d1f7a85e33a%40anthropic-plugin-directory)。直接說「幫我想新功能」「這個點子我講不清楚」「這個功能上線一個月了，成效如何」，對應的 skill 就會啟動。
+
+### 整個迴圈怎麼走
+
+| | 階段 | 用什麼 | 做到哪裡算完成 |
+| :-- | :-- | :-- | :-- |
+| 1 | **存靈感** | `idea-potion` | 零碎的想法放進材料櫃，隨時可以做 |
+| 2 | **找點子** | `find-ideas` | 選出一個點子，知道最危險的假設是什麼 |
+| 3 | **想清楚** | `shape-idea` | 範圍和成功標準定案。有畫面時，可以用 `ui-feel` 選出喜歡的樣子 |
+| 4 | **開發** | 你慣用的開發流程 | 先驗證沒把握的部分，再問實作細節、寫規格、動手做。有畫面時，可以搭配三個 UI skill |
+| 5 | **回顧** | `review-outcome` | 對照成功標準，決定下一步；新的痛點帶回第 2 步 |
+| 6 | **整理成果** | `project-story` | 隨時可以做，把過程整理成作品集和面試素材 |
+
+不用每次從頭走，從你現在的位置開始就好。
+
+### 有畫面的產品：搭配 UI skills
+
+[ui-feel-skills](https://github.com/minuet878-prog/ui-feel-skills) 是另外三個選用的 skill，給說不出設計名詞的人：
+
+| Skill | 在迴圈的哪裡 | 做什麼 |
+| :-- | :-- | :-- |
+| `ui-feel` | 想清楚、開發 | 從真實 App 挑喜歡的地方；把「更高級」「怪怪的」變成可以選的改法 |
+| `ui-tryout` | 開發 | 先做一頁，走過一遍再推到其他頁 |
+| `ui-trim` | 開發 | 增刪畫面文字前，先列給你批准 |
+
+要另外安裝。沒裝或點子沒有畫面時，迴圈照常運作。
 
 ## 認識奎爾
 
@@ -55,14 +80,14 @@
 | :-- | :-- | :-- | :-- |
 | 1 | **工坊開門** | 使用五個 skill 的任何一個 | 一般畫面變成奎爾的工坊，場景換成那個 skill 的咒語 |
 | 2 | **闔眼** | `shape-idea` 收尾後你同意進入開發，或在工坊裡輸入 `/grill-with-docs`、`/to-spec`、`/implement` 等開發用的 skill | 眼皮越來越重，約 4 秒後闔上，工坊熄燈 |
-| 3 | **交接** | 闔眼的同時 | Claude 把點子的範圍、成功標準和已知的坑寫成簡報，開一個新的 session，畫面自動切過去 |
-| 4 | **位元世界** | 新 session 開始 | 黑白的電腦世界開機，在這裡專心開發 |
+| 3 | **交接** | 闔眼的同時 | Claude 把範圍、成功標準、已知的坑、還沒問的實作問題和畫面喜好寫成簡報，開一個新的 session，畫面自動切過去 |
+| 4 | **位元世界** | 新 session 開始 | 黑白的電腦世界開機，實作細節在這裡才問，也在這裡開發 |
 | 5 | **天亮** | `/retro` 做完，或按「醒來」 | 睜開眼睛，天亮了；原本的工坊也在幾秒內醒來 |
 | 6 | **回到工坊** | 回到原本的 session | 輸入框上方出現「回溯鏡：看成果」和「吟遊詩：寫故事」，按下就開始 `review-outcome` 或 `project-story` |
 
 `review-outcome` 找到的新痛點，可以再帶回 `find-ideas`，開始下一輪。
 
-沒有主題時，五個 skill 的用法和結果完全一樣。兩者怎麼接在一起，見 [整合說明](docs/workshop-integration.md)。
+裝了工坊後，`shape-idea` 只談「做什麼、為什麼」，技術詞彙和實驗移到新的 session。沒有主題時沒有地方可以交接，`shape-idea` 會照原本的步驟全部做完，其他四個 skill 完全一樣。兩者怎麼接在一起，見 [整合說明](docs/workshop-integration.md)。
 
 <p align="center"><img src="https://raw.githubusercontent.com/minuet878-prog/quill-workshop/main/assets/spells.png" alt="五個咒語對應的像素風場景" width="720"></p>
 
